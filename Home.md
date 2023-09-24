@@ -2,4 +2,4 @@
 
 ***
 
-!(https://i.redd.it/8wlaozbp6h8b1.jpg)
+![](https://i.redd.it/8wlaozbp6h8b1.jpg)
